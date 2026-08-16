@@ -1,0 +1,14 @@
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\bin\Debug\net10.0\ConceprosC#.exe
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\bin\Debug\net10.0\ConceprosC#.deps.json
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\bin\Debug\net10.0\ConceprosC#.runtimeconfig.json
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\bin\Debug\net10.0\ConceprosC#.dll
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\bin\Debug\net10.0\ConceprosC#.pdb
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.AssemblyInfoInputs.cache
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.AssemblyInfo.cs
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.csproj.CoreCompileInputs.cache
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.dll
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\refint\ConceprosC#.dll
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.pdb
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ConceprosC#.genruntimeconfig.cache
+C:\Users\zamor\OneDrive\Josué Zamora\TEC\ALGORITMOS Y ESTRUCTURAS DE DATOS 1\PROGRAMACIÓN\ConceprosC#\ConceprosC#\obj\Debug\net10.0\ref\ConceprosC#.dll
